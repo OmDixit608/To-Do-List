@@ -1,0 +1,58 @@
+ body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 200vh;
+      background: radial-gradient(circle, white 50%, white 100%);
+    }
+    .chakra {
+      width: 200px;
+      height: 200px;
+      border: 12px solid gold;
+      border-radius: 50%;
+      border-top: 12px solid gold;
+      border-bottom: 12px solid gold;
+      position: relative;
+      box-shadow: 0 0 25px gold, 0 0 50px gold;
+    }
+    .chakra::before, .chakra::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 180px;
+      height: 1px;
+      background: gold;
+      transform-origin: center;
+    }
+    .chakra::after{
+      transform: rotate(90deg);
+    }
+    .blade {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 100px;
+      height: 2px;
+      background: orange;
+      transform-origin: left center;
+    }
+    .blade:nth-child(1) { transform: rotate(45deg); }
+    .blade:nth-child(2) { transform: rotate(135deg); }
+    .blade:nth-child(3) { transform: rotate(225deg); }
+    .blade:nth-child(4) { transform: rotate(315deg); }
+    .outer-blades {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+.outer-blade:nth-child(1) { transform: rotate(0deg); }
+.outer-blade:nth-child(2) { transform: rotate(45deg); }
+.outer-blade:nth-child(3) { transform: rotate(90deg); }
+.outer-blade:nth-child(4) { transform: rotate(135deg); }
+.outer-blade:nth-child(5) { transform: rotate(180deg); }
+.outer-blade:nth-child(6) { transform: rotate(225deg); }
+.outer-blade:nth-child(7) { transform: rotate(270deg); }
+.outer-blade:nth-child(8) { transform: rotate(315deg); }

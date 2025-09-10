@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Interactive To-Do List</title>
+  <link rel="stylesheet" href="./To do.css">
+  <link rel="stylesheet" href="./Sudharsation chakra.css">
+</head>
+<body>
+  <div class="A">
+    <div class="container"><div class="B">
+      <div class="chakra" id="chakra">
+  <div class="blade"></div>
+  <div class="blade"></div>
+  <div class="blade"></div>
+  <div class="blade"></div>
+</div>
+</div>
+    <h1 class="C">📝 My To-Do List</h1>
+    <input type="text" id="taskInput" placeholder="please Enter a task...">
+    <button onclick="addTask()">Add Task</button>
+    <ul id="taskList"></ul>
+   </div>
+ </div>
+  <script src="./to-do-list.js"></script>
+<script>
+  let angle = 0;
+  const chakra = document.getElementById("chakra");
+
+  function rotateChakra() {
+    angle = (angle + 2) % 360; 
+    chakra.style.transform = `rotate(${angle}deg)`;
+    requestAnimationFrame(rotateChakra);
+  }
+
+  rotateChakra();
+</script>
+</body>
+</html>

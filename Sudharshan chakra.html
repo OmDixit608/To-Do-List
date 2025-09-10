@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sudarshan Chakra JS Rotation</title>
+ <link rel="stylesheet" href="./Sudharsation chakra.css">
+</head>
+<body>
+  <div class="chakra" id="chakra">
+  <div class="blade"></div>
+  <div class="blade"></div>
+  <div class="blade"></div>
+  <div class="blade"></div>
+</div>
+<script>
+  let angle = 0;
+  const chakra = document.getElementById("chakra");
+
+  function rotateChakra() {
+    angle = (angle + 2) % 360; 
+    chakra.style.transform = `rotate(${angle}deg)`;
+    requestAnimationFrame(rotateChakra);
+  }
+  rotateChakra();
+</script>
+
+</body>
+</html>
